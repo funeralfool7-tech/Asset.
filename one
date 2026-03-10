@@ -1,4 +1,4 @@
-obj1.Parent = workspaceew("Folder")
+local obj1 = Instance.new("Folder")
 obj1.Name = "Gojo"
 local obj2 = Instance.new("Folder")
 obj2.Name = "Particles"
